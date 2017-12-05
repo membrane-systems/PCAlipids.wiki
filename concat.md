@@ -16,8 +16,8 @@
 * -dt \<time in ps; number to determine from which frame to read the trajectory>
 * -oc \<output trajectory file> - concatenated trajectory
 * -oa \<output topology file> - average structure calculated from the concatenated trajectory
-* -r \<lipid name>
-* -l \<number of frames>
+* -l \<lipid name> - (example POPC)
+* -sf <time in ps> - start frame
 
 **Example**
 ```bash 
