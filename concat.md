@@ -24,4 +24,4 @@ $ pcalipids concat -f trajectory.xtc -t structure.pdb -ref reference.pdb -stride
 
 **Source**
 
-[con_traj.py](https://github.com/membrane-systems/PCAlipids/blob/master/scr/con_traj.py) - source code
+[concat.py](https://github.com/membrane-systems/PCAlipids/blob/master/scr/con_traj.py) - source code
