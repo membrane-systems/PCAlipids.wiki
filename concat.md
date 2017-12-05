@@ -6,11 +6,11 @@
 
 **Parameters**:
 
-**Required**:
+***Required***:
 * -f \<input trajectory file> 
 * -t \<input topology file> 
 
-**Optional**:
+***Optional***:
 * -ref \<reference structure>
 * -stride \<positive integer; step of reading frames> 
 * -dt \<time in ps; number to determine from which frame to read the trajectory>
