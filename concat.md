@@ -16,7 +16,7 @@
 * -dt \<time in ps; number to determine from which frame to read the trajectory>
 * -oc \<output trajectory file> - concatenated trajectory
 * -oa \<output topology file> - average structure calculated from the concatenated trajectory
-* -r \<lipid resname>
+* -r \<lipid name>
 * -l \<number of frames>
 
 **Example**
